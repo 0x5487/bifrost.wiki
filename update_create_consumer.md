@@ -1,4 +1,7 @@
-#### Path ####
+### Consumer ###
+The Consumer endpoint allow you to create/update/delete consumer.  The consumer's information will be forwarded to each api service by http header.
+
+#### Resource ####
 PUT /v1/consumers
 
 #### Request ####
@@ -14,6 +17,12 @@ PUT /v1/consumers
     }
 }
 ```
+
+| **Name** | **Type** | **Description** |
+|----------|-----------------|-------------|
+| app     | string | your application name |
+| custom_fields            | object | it allows you to add extra information to consumer  |
+
 
 #### Response ####
 HTTP 201 Created<br/>
@@ -33,4 +42,4 @@ HTTP 201 Created<br/>
   "updated_at": "2016-08-29T07:33:29.01208712Z",
   "created_at": "2016-08-29T07:33:29.01208712Z"
 }
-```json
+```
