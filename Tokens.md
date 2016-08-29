@@ -20,7 +20,7 @@ PUT /v1/tokens
 |----------|-----------------|-------------|-----------|
 | id | string | It allows you to add extra information to consumer.    | :heavy_check_mark:|
 | consumer_id | string | consumer's unique id | |
-| expires_in| number | How long the token will be expired | |
+| expires_in| number | How long will the token be expired (unit:second) | |
 
 
 #### Response ####
