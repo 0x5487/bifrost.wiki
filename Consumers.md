@@ -1,7 +1,7 @@
 ## Consumer ##
 The Consumer endpoint allow you to create/update/delete consumer.  The consumer's information will be forwarded to each api service by http header.
 
-### Create/Update Consumer ###
+## Create/Update Consumer ##
 
 #### Resource ####
 PUT /v1/consumers
