@@ -4,6 +4,9 @@ The Consumer endpoint allow you to create/update/delete consumer.  The consumer'
 #### Resource ####
 PUT /v1/consumers
 
+#### Description ####
+Allow you to create/update consumer resource.
+
 #### Request ####
 
 ```json
