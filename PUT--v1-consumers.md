@@ -43,3 +43,7 @@ HTTP 201 Created<br/>
   "created_at": "2016-08-29T07:33:29.01208712Z"
 }
 ```
+
+| **Name** | **Type** | **Description** |
+|----------|-----------------|-------------|
+| id     | string | unique id of consumer |
